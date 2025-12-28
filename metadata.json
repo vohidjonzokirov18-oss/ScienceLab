@@ -1,0 +1,7 @@
+{
+  "name": "Math & Chem Lab Pro",
+  "description": "Foydalanuvchi kiritgan sonning kvadratini hisoblovchi, formulalar ensiklopediyasi va birliklar konverteriga ega zamonaviy ilmiy laboratoriya.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
